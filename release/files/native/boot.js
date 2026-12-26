@@ -25,7 +25,19 @@
   // Changes to the game's scripts, made as they load; the files stay as released. The metal titles (READY, K.O., ...) are
   // hundreds of stacked layers each: made once with &bake on the PC (bake.py), then native/art/metal/*.png.
   const PATCH = { 'js/ui/input.js': [   // Nintendo prompts by letter, as host.c maps the Switch buttons (A confirms; a prompt's letter is the button to press)
-      ["nsp: { a:'B', b:'A', x:'Y', y:'X',", "nsp: { a:'A', b:'B', x:'X', y:'Y',"]],
+      ["nsp: { a:'B', b:'A', x:'Y', y:'X',", "nsp: { a:'A', b:'B', x:'X', y:'Y',"],
+      // the fight buttons' default on the Switch (the user's choice, 2026-12-26), the "Switch Style" preset in place of SNES Style (by letter
+      // SNES Style put the light attacks on L / R): Y light punch, X heavy punch, L and ZR medium punch; B light kick, A heavy kick,
+      // R and ZL medium kick. Menus keep DEFAULT_PAD (A confirms). Once (nx.padLayout) a saved layout is moved to it as well; finisher
+      // shortcuts and assists on buttons it now uses are cleared (ZL / ZR held Ultra / Ultimate)
+      ["const DEFAULT_STICKS = { left: 'move', right: 'finishers' };", "const DEFAULT_STICKS = { left: 'move', right: 'finishers' };const NX_PAD_ = { R: [3], L: [1], Y: [4, 7], B: [5, 6], X: [2], A: [0] };"],
+      ["this.pad = load('kiu.pad', DEFAULT_PAD);", "this.pad = load('kiu.pad', Object.assign(JSON.parse(JSON.stringify(DEFAULT_PAD)), NX_PAD_));"],
+      ["(localStorage.getItem('kiu.controlPreset')||'SNES')", "(localStorage.getItem('kiu.controlPreset')||'Switch')"],
+      ["this.fillFinishers();Input.current = this;", "if(localStorage.getItem('nx.padLayout')!=='1'){Object.assign(this.pad,JSON.parse(JSON.stringify(NX_PAD_)));const used=new Set(Object.values(NX_PAD_).flat());for(const k of FINISHERS.concat(ASSISTS))if(Array.isArray(this.pad[k]))this.pad[k]=this.pad[k].filter(b=>!used.has(b));save('kiu.pad',this.pad);this.presetName='Switch';save('kiu.controlPreset',this.presetName);try{localStorage.setItem('nx.padLayout','1');}catch{}}this.fillFinishers();Input.current = this;"],
+      ["this.pad=Object.assign(JSON.parse(JSON.stringify(DEFAULT_PAD)),assists);if(name==='Modern')Object.assign(this.pad,{R:[2],Y:[3],X:[5],L:[0],B:[1],A:[7]});this.presetName=name==='Modern'?'Modern':'SNES';", "this.pad=Object.assign(JSON.parse(JSON.stringify(DEFAULT_PAD)),assists);Object.assign(this.pad,name==='Modern'?{R:[2],Y:[3],X:[5],L:[0],B:[1],A:[7]}:JSON.parse(JSON.stringify(NX_PAD_)));this.presetName=name==='Modern'?'Modern':'Switch';"]],
+    // Options > Sound > Ultimate Announcer: Original unless Dad Fighter is picked (the user's choice, 2026-12-26). The game kept only "off"
+    // (no flag meant Dad Fighter once unlocked); here the flag is false for Dad Fighter, true or missing for Original
+    'js/audio/dad-announcer.js': [["profile.state?.unlocks?.dadAnnouncerOff !== true", "profile.state?.unlocks?.dadAnnouncerOff === false"]],
     'js/engine/native-weather-ki2.js': [   // the rain / snow flakes in C (host.c weather2): up to 200 flakes, 16 pixels each, a frame. ?nowx: in JS
       ["for(let i=0;i<n;i++){", "const c_=/nowx/.test(nx.query)?undefined:nx.weather2(s.pool,s.mask,n,snow?1:0,base,bias,spread,shift,s.seed,count|0);if(c_!==undefined)s.seed=c_;else for(let i=0;i<n;i++){"]],
     'js/render/native-sky.js': [   // decoding and colouring in C (host.c); ?skycheck does both ways and compares
@@ -240,6 +252,16 @@
   // Options > Display > 4:3 Sides (the port's own; kiu.sidefill.nx, Blurred unless set to Black): sideFill_ below draws it
   globalThis.nxSideFill_ = () => { try { return localStorage.getItem('kiu.sidefill.nx') !== '0'; } catch { return true; } };
   globalThis.nxSideFillToggle_ = () => { try { localStorage.setItem('kiu.sidefill.nx', nxSideFill_() ? '0' : '1'); } catch {} };
+  (PATCH['js/ui/options.js'] ||= []).push(["profile.setUnlock('dadAnnouncerOff',KIDadAnnouncer.enabled(profile)?true:null)", "profile.setUnlock('dadAnnouncerOff',KIDadAnnouncer.enabled(profile))"],   // dad-announcer.js above
+    ["{label:'SNES Style',act:()=>{this.app.input.setPreset('SNES');this.controls();}}", "{label:'Switch Style',act:()=>{this.app.input.setPreset('SNES');this.controls();}}"],   // input.js above: SNES Style is the Switch layout here
+    ["back to the SNES Style defaults.'}", "back to the Switch Style defaults.'}"], ["goes back to the SNES Style defaults.'", "goes back to the Switch Style defaults.'"],
+    ["'Modern: X = light punch", "'Switch Style: Y = light punch · LB / RT = medium punch · X = heavy punch · B = light kick · RB / LT = medium kick · A = heavy kick. Modern: X = light punch"]);
+  // Options > Controls Mapping: the pad drawn with Switch buttons whatever the preset (the game drew a SNES pad for SNES Style and an
+  // Xbox one otherwise, by their own letters): the same picture (a Pro Controller's layout but for the face letters) with A right,
+  // B bottom, X top, Y left, L / R, ZL / ZR and − / +, each at its place on a Switch; cards and leader lines as the Xbox ones
+  PATCH['js/ui/menu-controller.js'] = [["const ROLES={", "PADS.switch={img:'img/ui/controller-xbox.png',aspect:.6732,names:{0:'A',1:'B',2:'X',3:'Y',4:'L',5:'R',6:'ZL',7:'ZR',8:'\u2212',9:'+',10:'LS',11:'RS'},pts:{ZL:[.2344,.0283],ZR:[.7714,.0283],L:[.194,.1244],R:[.8118,.1244],X:[.7483,.2576],Y:[.6813,.3477],A:[.8141,.3477],B:[.7483,.4377],'\u2212':[.4273,.3429],'+':[.5716,.3429],LS:[.2344,.3345],RS:[.6155,.5506],DPad:[.3557,.5866]},slots:{ZL:[180,95],L:[140,215],'\u2212':[255,180],'+':[360,180],X:[440,95],ZR:[545,95],R:[625,185],LS:[150,600],DPad:[250,650],RS:[380,690],Y:[450,600],B:[530,695],A:[620,620]}};const ROLES={"],
+    ["const kind=which(input.presetName),pad=PADS[kind]", "const kind='switch',pad=PADS[kind]"], ["(kind==='snes'?'SNES controller':'Xbox controller')", "'Switch controller'"],
+    ["held.add(kind==='xbox'?'LS':'DPad');if(kind==='xbox'&&", "held.add(kind!=='snes'?'LS':'DPad');if(kind!=='snes'&&"]];
   (PATCH['js/ui/options.js'] ||= []).push(["Display only: the fight plays exactly the same.'}", "Display only: the fight plays exactly the same.'},{label:()=> '4:3 Sides · '+arrows(nxSideFill_()?'Blurred':'Black'),adjust:()=>{nxSideFillToggle_();paint();},act:()=>{nxSideFillToggle_();paint();},desc:'Switch: in a 4:3 fight, fill the bars either side with a soft, dimmed copy of the picture. Black leaves them empty.'}"]);
   // a widescreen fight (Options > Display > Widescreen): the desert's heat (the haze, its warm veil and the rising bands) covered only
   // the 4:3 middle of the 16:9 stage, leaving a seam at each 4:3 edge. Here it spans the whole stage, as the stage picture does. ?heat43: as the game draws it

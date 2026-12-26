@@ -557,6 +557,8 @@ G.nxPickFile_ = (input) => setTimeout(() => pick_(input), 0);
 const api_ = (p, o) => { const json = (v, status = 200) => new Response(JSON.stringify(v), { status, url: p, headers: { 'content-type': 'application/json' } });
   // the custom fighter / stage packs (serve.ps1 CustomPacks): the folders of switch/ki-ultimate/Custom Characters and Stages/ that hold a pack.json
   if (p === 'api/custom-packs') { const root = 'Custom Characters and Stages/'; return json((nx.list(root) || []).filter((f) => f.dir && nx.size(root + f.name + '/pack.json') >= 0).map((f) => f.name).sort()); }
+  // Options › Updates (js/ui/updates.js): update.js, read at the first ask
+  if (p.startsWith('api/update/')) { if (!G.nxUpdate_) nx.run('native/update.js'); return G.nxUpdate_(p, o); }
   const m = /^api\/custom-sounds\/(ki[12]_[a-z0-9_]{1,40})(\/open)?$/.exec(p); if (!m) return json({ ok: false, error: 'Not on the Switch.' }, 404);
   const rel = 'Custom Characters and Stages/Sounds/' + m[1] + '/', post = String(o.method || 'GET').toUpperCase() === 'POST';
   if (m[2]) return json({ ok: false, error: 'Put the audio files (MP3, OGG, WAV, FLAC) in switch/ki-ultimate/' + rel + ' (FTP or the SD card), then Rescan files.' });
@@ -668,7 +670,8 @@ let here_ = new URL('http://switch/'); here_.search_ = !nx.query || nx.query[0] 
 const go_ = (u) => { const to = new URL(u, here_.href); if (to.origin !== here_.origin) { nx.print('not opened: ' + to.href); return; } here_ = to; setTimeout(() => G.nxNavigate_?.(to), 0); };
 const moved_ = (u) => { if (u == null) return; const to = new URL(u, here_.href); if (to.origin === here_.origin) here_ = to; };
 G.location = { get href() { return here_.href; }, set href(v) { go_(v); }, get search() { return here_.search; }, set search(v) { const u = new URL(here_.href); u.search = v; go_(u.href); }, get hash() { return here_.hash; }, set hash(v) { here_.hash = v; }, get pathname() { return here_.pathname; }, get origin() { return here_.origin; }, get host() { return here_.host; }, get hostname() { return here_.hostname; }, get port() { return here_.port; }, get protocol() { return here_.protocol; },
-  assign: go_, replace: go_, reload: noop, toString() { return here_.href; } };
+  assign: go_, replace: go_, reload: () => nx.relaunch(),   // the program starts again (update.js; Bug Report's restart)
+  toString() { return here_.href; } };
 G.history = { replaceState(s, t, u) { moved_(u); this.state = s ?? null; }, pushState(s, t, u) { moved_(u); this.state = s ?? null; }, state: null, back: noop, length: 1 };
 G.screen = { width: 1920, height: 1080 }; G.innerWidth = 1920; G.innerHeight = 1080; G.devicePixelRatio = 1;
 // the pad as a browser shows it: one snapshot object while its state stays the same, its timestamp the time it last changed

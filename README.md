@@ -12,7 +12,9 @@ Support the port: [ko-fi.com/thorhax](https://ko-fi.com/thorhax)
 - compiles the KI1 and KI2 arcade programs for the Switch's processor with Clang and LLD running in the page
   (WebAssembly; `release/llvm.wasm`, built by `tools/build-clang-wasm.sh`);
 - adds the port (`release/ki-port.nro`, its scripts and art), with an icon drawn from the game's own title logo, and the
-  shader cache for the 3D scenes.
+  shader cache for the 3D scenes;
+- keeps the port up to date: the port's Options › Updates reads `release/manifest.json` (signed by the port's author) from
+  this repository while it is public, and downloads only the files that changed.
 
 Nothing in this repository comes from Killer Instinct or Killer Instinct 2. The zip the page makes holds files built from
 the player's own ROMs: it is for their own use.

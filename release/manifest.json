@@ -1,9 +1,14 @@
 {
  "game_version": "1.0.4-beta",
- "port_version": "1.0.4-beta",
+ "port_release": 1,
+ "port_version": "1.0.4-beta NX 1",
  "arc_abi": 1,
+ "date": "2026-12-26",
+ "notes": "KI Ultimate NX 1, the first release with updates.\n- Options > Updates works on the Switch: new versions of the port install from here and keep your icon, saves, settings and arcade modules.\n- Fight buttons default to Switch Style: Y light punch, X heavy punch, L and ZR medium punch; B light kick, A heavy kick, R and ZL medium kick.\n- The Ultimate Announcer is Original unless you pick Dad Fighter.",
  "nro": "ki-port.nro",
- "nro_sha256": "9d0eb6e6c254c352b060de56b4489c8c0526bd4f4a75f3d503733a967e2537ba",
+ "nro_sha256": "a737c637f26144be7d4f861b313891fb2ff1ad560b77383ba87328faef9f3a75",
+ "nro_size": 21693896,
+ "nro_body_sha256": "9e24fbe222751d6c9a83f2ed7613a86e702f5fae75e375d1bcefd47611c3a1b5",
  "clang": "llvm.wasm",
  "clang_size": 71896713,
  "files": [
@@ -208,8 +213,8 @@
   {
    "path": "native/boot.js",
    "src": "files/native/boot.js",
-   "size": 115035,
-   "sha256": "b793816f08cbd4765d647561514be1fcb36b1b84b869a2c99c60a6b77069d132"
+   "size": 119560,
+   "sha256": "ffd32a3852c8fc0047b87e6e678cd86d0c070a162c9ff9849982bfbc5a7b6136"
   },
   {
    "path": "native/dscheck.js",
@@ -220,8 +225,8 @@
   {
    "path": "native/env.js",
    "src": "files/native/env.js",
-   "size": 149459,
-   "sha256": "c44f6ee622b7ebb1c7692f690236dd2045b6c7517c498bb04c1b79518034db45"
+   "size": 149729,
+   "sha256": "7d68b95e9ff50f8446465a79ae6eebd299db39d0c1743e388cbaed5481cdd94d"
   },
   {
    "path": "native/hud.js",
@@ -276,6 +281,12 @@
    "src": "files/native/touch.js",
    "size": 12943,
    "sha256": "3dd0dfddbe5a6fa8bc9401d02cf181a6c82a77443e59bb6d5caebd2b76282e7a"
+  },
+  {
+   "path": "native/update.js",
+   "src": "files/native/update.js",
+   "size": 16656,
+   "sha256": "933fab0965280e01f58c20974994c356e8c154902a49c4e3f9990bb33c0592dc"
   },
   {
    "path": "native/webgl.js",

@@ -1,0 +1,126 @@
+{
+ "ready": [
+  {
+   "file": "metal/ready_0.png",
+   "w": 287,
+   "h": 643,
+   "sw": "143.39px",
+   "sh": "321.3px",
+   "overlap": "33",
+   "cls": ""
+  },
+  {
+   "file": "metal/ready_1.png",
+   "w": 226,
+   "h": 643,
+   "sw": "112.80000000000001px",
+   "sh": "321.3px",
+   "overlap": "33",
+   "cls": ""
+  },
+  {
+   "file": "metal/ready_2.png",
+   "w": 282,
+   "h": 643,
+   "sw": "140.73000000000002px",
+   "sh": "321.3px",
+   "overlap": "33",
+   "cls": ""
+  },
+  {
+   "file": "metal/ready_3.png",
+   "w": 258,
+   "h": 643,
+   "sw": "128.76px",
+   "sh": "321.3px",
+   "overlap": "33",
+   "cls": ""
+  },
+  {
+   "file": "metal/ready_4.png",
+   "w": 269,
+   "h": 643,
+   "sw": "134.08px",
+   "sh": "321.3px",
+   "overlap": "33",
+   "cls": ""
+  }
+ ],
+ "ko": [
+  {
+   "file": "metal/ko_0.png",
+   "w": 1021,
+   "h": 635,
+   "sw": "510.47px",
+   "sh": "317.31px",
+   "overlap": "33",
+   "cls": ""
+  }
+ ],
+ "supreme": [
+  {
+   "file": "metal/supreme_0.png",
+   "w": 1809,
+   "h": 699,
+   "sw": "904.1500000000001px",
+   "sh": "349.23px",
+   "overlap": "33",
+   "cls": ""
+  }
+ ],
+ "awesome": [
+  {
+   "file": "metal/awesome_0.png",
+   "w": 1905,
+   "h": 688,
+   "sw": "952.0300000000001px",
+   "sh": "343.91px",
+   "overlap": "33",
+   "cls": ""
+  }
+ ],
+ "ultimate": [
+  {
+   "file": "metal/ultimate_0.png",
+   "w": 1737,
+   "h": 893,
+   "sw": "868.24px",
+   "sh": "446.32000000000005px",
+   "overlap": "33",
+   "cls": ""
+  }
+ ],
+ "banner-PLAYER-1-WINS": [
+  {
+   "file": "metal/banner-PLAYER-1-WINS_0.png",
+   "w": 1234,
+   "h": 171,
+   "sw": "617px",
+   "sh": "85.5px",
+   "overlap": "28",
+   "cls": "nt-banner-metal"
+  }
+ ],
+ "banner-PLAYER-2-WINS": [
+  {
+   "file": "metal/banner-PLAYER-2-WINS_0.png",
+   "w": 1277,
+   "h": 171,
+   "sw": "638.5px",
+   "sh": "85.5px",
+   "overlap": "28",
+   "cls": "nt-banner-metal"
+  }
+ ],
+ "banner-DRAW": [
+  {
+   "file": "metal/banner-DRAW_0.png",
+   "w": 508,
+   "h": 171,
+   "sw": "254px",
+   "sh": "85.5px",
+   "overlap": "28",
+   "cls": "nt-banner-metal"
+  }
+ ]
+}

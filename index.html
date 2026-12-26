@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KI Ultimate NX installer</title>
+<style>
+  :root { --bg: #111014; --panel: #1b1a21; --line: #2e2c38; --text: #e9e6ef; --dim: #a39fb0; --accent: #e0a030; --good: #7fd08a; --bad: #ff7a6b; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 860px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 30px; margin: 0 0 4px; letter-spacing: 0.5px; }
+  h1 span { color: var(--accent); }
+  .sub { color: var(--dim); margin: 0 0 24px; }
+  .kofi { display: inline-block; margin: 0 0 24px; padding: 8px 14px; border-radius: 8px; background: #29abe0; color: #fff; text-decoration: none; font-weight: 600; }
+  .step { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 18px 20px; margin: 14px 0; opacity: 0.6; }
+  .step.active { opacity: 1; border-color: var(--accent); }
+  .step h2 { font-size: 18px; margin: 0 0 8px; }
+  .step h2 b { color: var(--accent); margin-right: 8px; }
+  .step p, .step li { color: var(--dim); margin: 6px 0; }
+  .step code { color: var(--text); background: #26242e; padding: 1px 6px; border-radius: 4px; }
+  button { font: inherit; font-weight: 600; padding: 10px 18px; border-radius: 8px; border: 0; background: var(--accent); color: #1a1205; cursor: pointer; }
+  button:disabled { background: #3a3744; color: #77737f; cursor: default; }
+  #folder { margin-left: 12px; color: var(--text); }
+  label { color: var(--text); }
+  progress { width: 100%; height: 14px; margin: 10px 0 4px; accent-color: var(--accent); }
+  #status { color: var(--text); font-size: 14px; }
+  #log { margin-top: 12px; background: #0c0b0f; border: 1px solid var(--line); border-radius: 8px; padding: 10px 12px; height: 220px; overflow: auto; font: 13px/1.45 ui-monospace, Consolas, monospace; color: var(--dim); }
+  #log .good { color: var(--good); } #log .bad { color: var(--bad); }
+  #nosupport { background: #3a1714; color: #ffd2cc; border-radius: 8px; padding: 12px 14px; margin: 0 0 16px; }
+  details { color: var(--dim); margin: 22px 0 0; } details p { margin: 6px 0; }
+  footer { color: var(--dim); font-size: 13px; margin-top: 30px; border-top: 1px solid var(--line); padding-top: 14px; }
+  footer a, details a { color: var(--accent); }
+</style>
+</head>
+<body>
+<main>
+  <h1>KI Ultimate <span>NX</span> installer</h1>
+  <p class="sub">Makes the complete Nintendo Switch package of KI Ultimate <span id="ver"></span> from your own copy, in this browser. Nothing is uploaded: your files are only read here.</p>
+  <a class="kofi" href="https://ko-fi.com/thorhax" target="_blank" rel="noopener">Support the port on Ko-fi: ko-fi.com/thorhax</a>
+  <div id="nosupport" hidden></div>
+
+  <section class="step active" data-step="1">
+    <h2><b>1</b>Your KI Ultimate folder</h2>
+    <p>You need KI Ultimate <span class="gamever"></span> installed on this computer with its own setup finished (it builds the game's data from your MAME files: <code>kinst.zip</code>, <code>kinst2.zip</code> and their <code>.chd</code> disk images). Choose the folder that holds <code>ki-ultimate</code> and <code>ki-arcade</code> (by default <code>KI Ultimate</code> in your user folder).</p>
+    <button id="pick">Choose the KI Ultimate folder</button><span id="folder"></span>
+  </section>
+
+  <section class="step" data-step="2">
+    <h2><b>2</b>Make the package</h2>
+    <p>One zip of about 4.5 GB with everything the Switch needs: the port, the game's files packed for it, the arcade programs compiled for the Switch from your ROMs, and the shader cache for the 3D scenes. It takes 10 to 30 minutes and needs about 5 GB free where you save it.</p>
+    <p><label><input type="checkbox" id="packs" checked disabled> Include the custom characters and stages from your install</label></p>
+    <button id="go" disabled>Create the zip</button>
+  </section>
+
+  <section class="step" data-step="3">
+    <h2><b>3</b>Progress</h2>
+    <progress id="bar" max="100" value="0"></progress>
+    <div id="status">Waiting.</div>
+    <div id="log"></div>
+  </section>
+
+  <section class="step" data-step="4">
+    <h2><b>4</b>Put it on the Switch</h2>
+    <ol>
+      <li>Unzip it to the root of your SD card: it makes <code>switch/ki-ultimate/</code>. If an older copy is there, let the new files replace the old ones.</li>
+      <li>Start the homebrew menu through a game (hold R while starting a game), not the album, so the port gets the full memory.</li>
+      <li>Start <b>KI Ultimate NX</b>. The first start takes a few seconds longer.</li>
+    </ol>
+    <p>The zip holds files built from your own ROMs: it is for your own use. Please do not share it.</p>
+  </section>
+
+  <details>
+    <summary>Questions</summary>
+    <p><b>Why does it need my install?</b> KI Ultimate ships no game data: its setup builds sprites, stages, sound and the arcade programs from your MAME files. This page packs that build for the Switch and compiles its arcade programs for the Switch's processor, so neither the page nor the port contains anything from the games.</p>
+    <p><b>What is downloaded?</b> The port itself, the shader cache, and a C compiler (Clang, about 60 MB) that runs in the page. Your browser keeps them, so a second run starts faster.</p>
+    <p><b>Offline:</b> download this site's files and serve the folder locally, for example <code>python -m http.server 8080</code> in it, then open <code>http://localhost:8080/</code> in Chrome or Edge.</p>
+  </details>
+
+  <footer>
+    KI Ultimate NX by Thorhax. KI Ultimate by BranchUnknown (<a href="https://github.com/BranchUnknown/ki-ultimate" target="_blank" rel="noopener">github.com/BranchUnknown/ki-ultimate</a>).
+    The compiler is LLVM's Clang and LLD (Apache 2.0 with LLVM exceptions), built for WebAssembly after <a href="https://yowasp.org/" target="_blank" rel="noopener">YoWASP</a>'s build. See <a href="release/NOTICES.txt">NOTICES.txt</a>.
+    Killer Instinct is a trademark of Microsoft. This is a fan project, not affiliated with Microsoft, Rare or Nintendo.
+  </footer>
+</main>
+<script type="module" src="app.js"></script>
+</body>
+</html>

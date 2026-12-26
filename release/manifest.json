@@ -1,0 +1,305 @@
+{
+ "game_version": "1.0.4-beta",
+ "port_version": "1.0.4-beta",
+ "arc_abi": 1,
+ "nro": "ki-port.nro",
+ "nro_sha256": "9d0eb6e6c254c352b060de56b4489c8c0526bd4f4a75f3d503733a967e2537ba",
+ "clang": "llvm.wasm",
+ "clang_size": 71896713,
+ "files": [
+  {
+   "path": "native/art/metal.json",
+   "src": "files/native/art/metal.json",
+   "size": 1997,
+   "sha256": "3a4f90b318c35c3df40d34f11b8902040d3e60ded06a03706fdaa3fa3ac65e67"
+  },
+  {
+   "path": "native/art/metal/awesome_0.png",
+   "src": "files/native/art/metal/awesome_0.png",
+   "size": 68107,
+   "sha256": "7a1b390722d344002ee90e0e2a2f7436bcdb5ba729e73ad34fccef1f82d3be4b"
+  },
+  {
+   "path": "native/art/metal/banner-DRAW_0.png",
+   "src": "files/native/art/metal/banner-DRAW_0.png",
+   "size": 10379,
+   "sha256": "c9d6216c6dbb42f1ecc5d7b5ae9dc60d12dc716e64579463c48b014b7156ff33"
+  },
+  {
+   "path": "native/art/metal/banner-PLAYER-1-WINS_0.png",
+   "src": "files/native/art/metal/banner-PLAYER-1-WINS_0.png",
+   "size": 20322,
+   "sha256": "588a3f14c747729a2997a6154dccfabfc0faed7a1bc62e213cf4d65761b51387"
+  },
+  {
+   "path": "native/art/metal/banner-PLAYER-2-WINS_0.png",
+   "src": "files/native/art/metal/banner-PLAYER-2-WINS_0.png",
+   "size": 21326,
+   "sha256": "80b35fb5a1abfedce3671fa9a80d7b30d67d9b56c51d51c813aab75f82fa97d7"
+  },
+  {
+   "path": "native/art/metal/ko_0.png",
+   "src": "files/native/art/metal/ko_0.png",
+   "size": 33325,
+   "sha256": "066b3e0103638fdb28695a4f7eeff2d40971619db1330f3502f662e4b0534ba6"
+  },
+  {
+   "path": "native/art/metal/ready_0.png",
+   "src": "files/native/art/metal/ready_0.png",
+   "size": 11420,
+   "sha256": "21dbf44a9776955af2888479059b4b0d6ec9a48c4e30ddc4debac031b94a7616"
+  },
+  {
+   "path": "native/art/metal/ready_1.png",
+   "src": "files/native/art/metal/ready_1.png",
+   "size": 4838,
+   "sha256": "0bc5ea4aa0a4e0c03815dd2ca2e0d32629228acbbf926f4fdd097e1c01b8935b"
+  },
+  {
+   "path": "native/art/metal/ready_2.png",
+   "src": "files/native/art/metal/ready_2.png",
+   "size": 9138,
+   "sha256": "6f005fa3dfe98f4f4747865a70e5426a7d0eeedf9f855ee9d7a8eb761d0e3224"
+  },
+  {
+   "path": "native/art/metal/ready_3.png",
+   "src": "files/native/art/metal/ready_3.png",
+   "size": 6996,
+   "sha256": "c546769a5307f18e6d75f77f0203c74cce1ec56d2d152969521b22d2da086acf"
+  },
+  {
+   "path": "native/art/metal/ready_4.png",
+   "src": "files/native/art/metal/ready_4.png",
+   "size": 10448,
+   "sha256": "e0a853f850f5bfa9f033b96063fa765eec2605a29a13fed1051c621158736542"
+  },
+  {
+   "path": "native/art/metal/supreme_0.png",
+   "src": "files/native/art/metal/supreme_0.png",
+   "size": 59881,
+   "sha256": "be9d6b44bca6d0b9e13fb60fb2b494a512ffa414762c40c428d408d2bee0930f"
+  },
+  {
+   "path": "native/art/metal/ultimate_0.png",
+   "src": "files/native/art/metal/ultimate_0.png",
+   "size": 434113,
+   "sha256": "2e97ffbb11978fc0dc52cb7feb48fe9bb089b39ed22c7dbcdacf7fb6a24cbac7"
+  },
+  {
+   "path": "native/art/meter_dark.png",
+   "src": "files/native/art/meter_dark.png",
+   "size": 809,
+   "sha256": "03cb2140389f1eff2b0f6013e58f6065894053e1c3d30cf87c2128118b19d932"
+  },
+  {
+   "path": "native/art/meter_flash.png",
+   "src": "files/native/art/meter_flash.png",
+   "size": 6397,
+   "sha256": "5bafb56f927060ee28748d461342da85a2fbf622992048a92343191898031677"
+  },
+  {
+   "path": "native/art/meter_gold.png",
+   "src": "files/native/art/meter_gold.png",
+   "size": 6238,
+   "sha256": "6d29a508da24619a9c5c74b59db53a82090da6d97c0a5e2675c28ffb23957a26"
+  },
+  {
+   "path": "native/art/meter_red.png",
+   "src": "files/native/art/meter_red.png",
+   "size": 6628,
+   "sha256": "2fe903653aaab8f2a1071db4a810923905bc41efdcd1c960ba7763aaac1de195"
+  },
+  {
+   "path": "native/art/title.json",
+   "src": "files/native/art/title.json",
+   "size": 124,
+   "sha256": "d6f944f6d91c31eb71d8a85c46294b365449646716250a753d6b4144f70a2b6c"
+  },
+  {
+   "path": "native/art/title/black.png",
+   "src": "files/native/art/title/black.png",
+   "size": 75183,
+   "sha256": "1e802aaf90bf13dd77a8cdac4304dc18b74ff5e34e4658481220550682738ada"
+  },
+  {
+   "path": "native/art/title/chrome.png",
+   "src": "files/native/art/title/chrome.png",
+   "size": 153722,
+   "sha256": "5a2160727d080b4011bdeeb2b577da3c57a1bb4dca3542d8a7d2b90c1b65b3a0"
+  },
+  {
+   "path": "native/art/title/letter0.png",
+   "src": "files/native/art/title/letter0.png",
+   "size": 10705,
+   "sha256": "00baf7337f54a2116c03dbeb5cd0bf32b7a30d7d5a4be8a3bc66d92e8b4129c7"
+  },
+  {
+   "path": "native/art/title/letter1.png",
+   "src": "files/native/art/title/letter1.png",
+   "size": 5924,
+   "sha256": "d40921063e1003d294e55dbebebd28b68b8398de7f3fd162e4f8ae1b50f34e04"
+  },
+  {
+   "path": "native/art/title/letter2.png",
+   "src": "files/native/art/title/letter2.png",
+   "size": 6558,
+   "sha256": "628aa97224e90333699bc9835c255ac91c76429d1d49f4e7cc9bf74a3bb34615"
+  },
+  {
+   "path": "native/art/title/letter3.png",
+   "src": "files/native/art/title/letter3.png",
+   "size": 7140,
+   "sha256": "31d85249383873796263a16c6d6f22d8be1834607361d8dea0d19a1c54634817"
+  },
+  {
+   "path": "native/art/title/letter4.png",
+   "src": "files/native/art/title/letter4.png",
+   "size": 13050,
+   "sha256": "feb6bf625a56244750c7d823cd423205c37cdaacf5b4734b89bf6d7faf2d0eb0"
+  },
+  {
+   "path": "native/art/title/letter5.png",
+   "src": "files/native/art/title/letter5.png",
+   "size": 11234,
+   "sha256": "c2d372b1b88cc1cad3ea5c0a050a6925f6213757fb1a21884f188aee3b9ee782"
+  },
+  {
+   "path": "native/art/title/letter6.png",
+   "src": "files/native/art/title/letter6.png",
+   "size": 6558,
+   "sha256": "628aa97224e90333699bc9835c255ac91c76429d1d49f4e7cc9bf74a3bb34615"
+  },
+  {
+   "path": "native/art/title/letter7.png",
+   "src": "files/native/art/title/letter7.png",
+   "size": 7716,
+   "sha256": "18657f1f5f85ac86466d54672a673bf042dceab2e0bdb325fdcb45a1bac58dbd"
+  },
+  {
+   "path": "native/art/title/metal.png",
+   "src": "files/native/art/title/metal.png",
+   "size": 143914,
+   "sha256": "03f2451aef86161ec2b224239e10f3c9487200482b5cd17e21a4bd8c737c12cb"
+  },
+  {
+   "path": "native/art/title/word.png",
+   "src": "files/native/art/title/word.png",
+   "size": 111232,
+   "sha256": "7c349002a88b8a10cd71fb63f58e87465d56d7a4a66c849ad08b304a8ef3da2f"
+  },
+  {
+   "path": "native/font.ttf",
+   "src": "files/native/font.ttf",
+   "size": 515228,
+   "sha256": "d29d1aaad5612dcca6ee92820b52c84e93511624e0500f3556ddc09e0b507225"
+  },
+  {
+   "path": "native/arc.js",
+   "src": "files/native/arc.js",
+   "size": 7504,
+   "sha256": "7303570bdeac6328733e902fd9371cfa70cff8758aee64215b7ff543085d6fe5"
+  },
+  {
+   "path": "native/arccheck.js",
+   "src": "files/native/arccheck.js",
+   "size": 3685,
+   "sha256": "16b4930d69b150a00924dd11d9fca16b8dde4127dbf0f9d70b32020534a300f4"
+  },
+  {
+   "path": "native/boot.js",
+   "src": "files/native/boot.js",
+   "size": 115035,
+   "sha256": "b793816f08cbd4765d647561514be1fcb36b1b84b869a2c99c60a6b77069d132"
+  },
+  {
+   "path": "native/dscheck.js",
+   "src": "files/native/dscheck.js",
+   "size": 2628,
+   "sha256": "adb65ab7c50e9e2f5ec2648cc2e30fca80961b7ddc9c3b26661bdac706442c8c"
+  },
+  {
+   "path": "native/env.js",
+   "src": "files/native/env.js",
+   "size": 149459,
+   "sha256": "c44f6ee622b7ebb1c7692f690236dd2045b6c7517c498bb04c1b79518034db45"
+  },
+  {
+   "path": "native/hud.js",
+   "src": "files/native/hud.js",
+   "size": 26384,
+   "sha256": "6d00dce4706062eff9888356c25f8186f9c32466449c81ce30d7c88f856249c6"
+  },
+  {
+   "path": "native/overrides.js",
+   "src": "files/native/overrides.js",
+   "size": 22038,
+   "sha256": "a99ad35d922d5ff0fcd438f62f1493d4df1d2865ab7b77a3dc3131837ace9fdc"
+  },
+  {
+   "path": "native/page.js",
+   "src": "files/native/page.js",
+   "size": 79754,
+   "sha256": "01c42af5458598d1e35eb18b3af4ba90c3fea78fb443cdd2ca91d4f7f5e60dd4"
+  },
+  {
+   "path": "native/paint.js",
+   "src": "files/native/paint.js",
+   "size": 65015,
+   "sha256": "c64e6b4e96fe8ea908c1b423f04630e9af1c602afa30fd243863c832a204d166"
+  },
+  {
+   "path": "native/shakegen.js",
+   "src": "files/native/shakegen.js",
+   "size": 1194,
+   "sha256": "206c1114b55be18fa3c0ecbf4490000b67d0296b84121ed885f8397e5204c353"
+  },
+  {
+   "path": "native/shakes.json",
+   "src": "files/native/shakes.json",
+   "size": 2227,
+   "sha256": "4e0c8a37f5b49e77b72bc8488ba44864761c19209bdf93f70c7629bba5a60a03"
+  },
+  {
+   "path": "native/stagecheck.js",
+   "src": "files/native/stagecheck.js",
+   "size": 3726,
+   "sha256": "2b2961e84911cf17cf5e7037d7229dfcfce3e6dda7b405c6fa456eab3f40dee9"
+  },
+  {
+   "path": "native/stages.js",
+   "src": "files/native/stages.js",
+   "size": 15769,
+   "sha256": "44f5a17ef9fc476919c7c91b75f17bf65ca94ed5819be8e28a737958b5f2ca6a"
+  },
+  {
+   "path": "native/touch.js",
+   "src": "files/native/touch.js",
+   "size": 12943,
+   "sha256": "3dd0dfddbe5a6fa8bc9401d02cf181a6c82a77443e59bb6d5caebd2b76282e7a"
+  },
+  {
+   "path": "native/webgl.js",
+   "src": "files/native/webgl.js",
+   "size": 58041,
+   "sha256": "0f2d336d744d73dd936073e8880f27c0c1147ca077c5b874b6b33fbcb056207e"
+  },
+  {
+   "path": "native/symbols.ttf",
+   "src": "files/native/symbols.ttf",
+   "size": 708920,
+   "sha256": "a4c5bc453ca281d90ea079e596da7ae0dfeb5777497c29ec254e76d97ff6f890"
+  },
+  {
+   "path": "native/glcache/mesa_shader_cache_sf/0320eceef27d1f76fde4460063968938c646644a02cd416b057f963d801017f3/NV12B/foz_cache.foz",
+   "src": "files/native/glcache/mesa_shader_cache_sf/0320eceef27d1f76fde4460063968938c646644a02cd416b057f963d801017f3/NV12B/foz_cache.foz",
+   "size": 423197,
+   "sha256": "aec25cc22358950a042e29bca3846a17cafd6f92c90ae934e70d76b4ef9061d0"
+  },
+  {
+   "path": "native/glcache/mesa_shader_cache_sf/0320eceef27d1f76fde4460063968938c646644a02cd416b057f963d801017f3/NV12B/foz_cache_idx.foz",
+   "src": "files/native/glcache/mesa_shader_cache_sf/0320eceef27d1f76fde4460063968938c646644a02cd416b057f963d801017f3/NV12B/foz_cache_idx.foz",
+   "size": 8656,
+   "sha256": "fa2ed82967915070fab2888386fc1615e2050d2b4b79b8b2893a17de3b45230d"
+  }
+ ]
+}

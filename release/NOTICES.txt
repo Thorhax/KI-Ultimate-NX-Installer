@@ -1,0 +1,22 @@
+KI Ultimate NX installer: notices
+
+The installer page and the port: KI Ultimate NX, by Thorhax. The game they serve: KI Ultimate by BranchUnknown
+(https://github.com/BranchUnknown/ki-ultimate, MIT).
+
+What the page downloads besides its own scripts:
+
+- llvm.wasm: Clang and LLD from the LLVM Project (https://llvm.org/), Apache License 2.0 with LLVM Exceptions,
+  on the YoWASP LLVM fork (https://github.com/YoWASP/llvm-project) and built after YoWASP's Clang build
+  (https://github.com/YoWASP/clang, ISC), with only the AArch64 back end, for WebAssembly (WASI) with wasi-sdk
+  (https://github.com/WebAssembly/wasi-sdk; wasi-libc: MIT / Apache 2.0 / BSD).
+  Its licence texts are in licenses/ (LLVM, Clang, LLD).
+- ki-port.nro: the port. Linked into it: QuickJS-ng (MIT), stb (public domain / MIT), dr_libs (public domain /
+  MIT-0), libwebp (BSD-3-Clause), libopus (BSD-3-Clause), libnx (ISC), deko3d (zlib), Mesa 26 (MIT) with its util
+  libraries, BLAKE3 (CC0 / Apache 2.0), Expat (MIT), Zstandard (BSD-3-Clause), mbedTLS (Apache 2.0),
+  libjpeg-turbo (BSD-3-Clause / IJG) and zlib (zlib).
+- native/glcache: Mesa's shader cache (compiled GPU programs of the port's 3D scenes, made with the NRO above).
+
+Nothing the page downloads contains anything from Killer Instinct or Killer Instinct 2: the game's data, and the
+arcade programs compiled for the Switch, are made in the player's browser from the player's own KI Ultimate install.
+
+Killer Instinct is a trademark of Microsoft. This is a fan project, not affiliated with Microsoft, Rare or Nintendo.

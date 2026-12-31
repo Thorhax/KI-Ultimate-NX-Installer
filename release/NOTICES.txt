@@ -19,7 +19,8 @@ What the page downloads besides its own scripts:
 The Windows setup program (KI Ultimate NX Setup.exe, windows/Setup.cs) downloads the same files (listed in
 windows.json) and KI Ultimate's own setup from its GitHub release. It carries:
 - chdman.exe from MAME 0.221 (https://www.mamedev.org), unchanged, GNU General Public License version 2 or later.
-  Its source code: https://github.com/mamedev/mame/releases/tag/mame0221
+  Its source code: mame0221s.7z on the program's download page (the installer repository's windows-setup-1 release),
+  and https://github.com/mamedev/mame/releases/tag/mame0221
   The program puts it, its licence text and this note in its own folder (tools\) for KI Ultimate's setup to use.
 - parts of KI Ultimate's tools/installer/Setup.cs (the MAME file checks, the folder guesses, the argument quoting and
   the Node.js download), MIT, BranchUnknown / KI Ultimate contributors.

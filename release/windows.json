@@ -68,8 +68,8 @@
   },
   {
    "path": "release/NOTICES.txt",
-   "size": 2291,
-   "sha256": "269d137c76e4334997a6573914b38dbe1b808eb7ee7df3a0246490124c6d0ca9"
+   "size": 2395,
+   "sha256": "eb5078f048701e6559a6786ac0bd7a048b1748a894bb01c2969f91162332772a"
   },
   {
    "path": "release/arc.h",

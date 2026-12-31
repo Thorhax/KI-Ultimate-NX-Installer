@@ -6,7 +6,14 @@ chosen folder and writes one zip on the same computer.
 
 Support the port: [ko-fi.com/thorhax](https://ko-fi.com/thorhax)
 
-## What it does
+## On Windows: KI Ultimate NX Setup
+**KI Ultimate NX Setup** (`KI.Ultimate.NX.Setup.exe`, under [Releases](../../releases/latest)) does it all in one program,
+straight from the MAME files (kinst.zip, kinst.chd, kinst2.zip, kinst2.chd), with no KI Ultimate install needed: it runs
+KI Ultimate's own setup, then makes the Switch files and writes them to the SD card. Its source is in the port's
+repository (`installer/windows/`); it carries chdman from MAME 0.221 (GPL-2.0-or-later), whose source is attached to the
+same release.
+
+## What the page does
 - packs the game's files and the arcade data that KI Ultimate's own setup built from the player's MAME files
   (`game.pak`, `arcade.pak`), copies the arcade disk images, repacks the KI2 skies for the port;
 - compiles the KI1 and KI2 arcade programs for the Switch's processor with Clang and LLD running in the page

@@ -5,6 +5,7 @@ homebrew port, by Thorhax) from the player's own KI Ultimate install, in the bro
 chosen folder and writes one zip on the same computer.
 
 Support the port: [ko-fi.com/thorhax](https://ko-fi.com/thorhax)
+Support the port: [patreon.com/thorhax](https://patreon.com/thorhax)
 
 ## On Windows: KI Ultimate NX Setup
 **KI Ultimate NX Setup** (`KI.Ultimate.NX.Setup.exe`, under [Releases](../../releases/latest)) does it all in one program,

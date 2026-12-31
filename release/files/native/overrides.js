@@ -106,6 +106,8 @@ A.step = function (fighters,ultra){
   // digit (rows 40-67; the hit count below starts at row 66 until timer 49); otherwise the digits sit still on rows 53-62. The lettering follows those rows column by column.
   if(this.game===1&&this.scoreLettering)for(let s=0;s<2;s++){const timer=this.timer(s);if(this.points[s]==null||!timer||timer>SCORE_SHOWN){this.scoreRows[s]=null;continue;}
    const lo=s?160:0,hi=s?320:160,last=timer>48?65:68,top=new Int16Array(160).fill(-1),bot=new Int16Array(160).fill(-1);let x0=-1,x1=-1;
+   // the column scan in C (host.c scoreRows); ?scorejs: here
+   const r_=/scorejs/.test(nx.query)?-2:nx.scoreRows(mul,col,lo,hi,last,top,bot);if(r_>=0){x0=r_&0xFFFF;x1=r_>>>16;}else if(r_===-2)
    for(let y=36;y<=last;y++)for(let i=lo;i<hi;i++){const p=(y*320+i)*4;if(col[p]|col[p+1]|col[p+2]||mul[p]!==255||mul[p+1]!==255||mul[p+2]!==255){const c=i-lo;if(top[c]<0)top[c]=y;bot[c]=y;if(x0<0||c<x0)x0=c;if(c>x1)x1=c;}
     mul[p]=mul[p+1]=mul[p+2]=255;col[p]=col[p+1]=col[p+2]=0;}
    this.scoreRows[s]=x0<0?null:{x0,x1,top,bot};}

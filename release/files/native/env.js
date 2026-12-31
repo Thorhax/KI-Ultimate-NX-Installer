@@ -73,7 +73,10 @@ for (const n of ['ResizeObserver', 'IntersectionObserver', 'PerformanceObserver'
 
 // ---- the page ----
 const VOID = new Set(['br', 'img', 'input', 'hr', 'meta', 'link', 'source', 'path', 'use', 'circle', 'rect', 'line', 'stop']);
-const camel = (s) => s.replace(/-([a-z])/g, (_, c) => c.toUpperCase()), dash = (s) => s.replace(/[A-Z]/g, c => '-' + c.toLowerCase());
+// a style or data name in the other spelling, kept once worked out (every style set or read went through a regular expression:
+// on the Switch a fight's HUD spent ~1% of its frame there); the cache is cleared if it ever holds over 4096 names
+const caseMemo_ = (f) => { const m = new Map(); return (s) => { let r = m.get(s); if (r === undefined) { if (m.size > 4096) m.clear(); r = f(s); m.set(s, r); } return r; }; };
+const camel = caseMemo_((s) => s.replace(/-([a-z])/g, (_, c) => c.toUpperCase())), dash = caseMemo_((s) => s.replace(/[A-Z]/g, c => '-' + c.toLowerCase()));
 const decode = (s) => s.indexOf('&') < 0 ? s : s.replace(/&(#x?[0-9a-f]+|\w+);/gi, (m, e) => e[0] === '#' ? String.fromCodePoint(e[1] === 'x' ? parseInt(e.slice(2), 16) : +e.slice(1)) : ({ amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: ' ', middot: '·', rsaquo: '›', lsaquo: '‹', ldquo: '“', rdquo: '”', times: '×', hellip: '…', mdash: '—', ndash: '–' })[e] ?? m);
 const lazyRev_ = /lazyrev/.test(G.nx?.query || ''); const rev = G.pageRev_ = { v: 0, paint: 0 };   // v: counts changes that move or restyle the page; paint: those that only move or fade a box
 const PAINT = new Set(['opacity', 'transform', 'translate', 'scale', 'rotate', 'filter']);

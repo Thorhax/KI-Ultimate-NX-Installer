@@ -1,14 +1,14 @@
 {
  "game_version": "1.0.4-beta",
- "port_release": 1,
- "port_version": "1.0.4-beta NX 1",
+ "port_release": 2,
+ "port_version": "1.0.4-beta NX 2",
  "arc_abi": 1,
- "date": "2026-12-26",
- "notes": "KI Ultimate NX 1, the first release with updates.\n- Options > Updates works on the Switch: new versions of the port install from here and keep your icon, saves, settings and arcade modules.\n- Fight buttons default to Switch Style: Y light punch, X heavy punch, L and ZR medium punch; B light kick, A heavy kick, R and ZL medium kick.\n- The Ultimate Announcer is Original unless you pick Dad Fighter.",
+ "date": "2026-12-31",
+ "notes": "KI Ultimate NX 2.\n- A short Thorhax intro plays at startup while the game loads. Any button skips it after 3 seconds.\n- Faster at stock clocks: Tiger Shrine's sky and KI2's stage props and smoke now run natively, and fights use less memory for textures.\n- More of the 3D scenes' shaders come ready-made, so fewer first-time hitches.\n- For 60 fps on every stage, overclock the CPU to 1581 MHz.",
  "nro": "ki-port.nro",
- "nro_sha256": "a737c637f26144be7d4f861b313891fb2ff1ad560b77383ba87328faef9f3a75",
- "nro_size": 21693896,
- "nro_body_sha256": "9e24fbe222751d6c9a83f2ed7613a86e702f5fae75e375d1bcefd47611c3a1b5",
+ "nro_sha256": "2c37182303220548e1c0817c73e76ca149e3f336c66e6a38dc0f1fa451c32bd0",
+ "nro_size": 26535368,
+ "nro_body_sha256": "3ee3421961f7c502b246aa7ac236c3bfeec6c4ca7f3db3d111d834b267144b03",
  "clang": "llvm.wasm",
  "clang_size": 71896713,
  "files": [
@@ -213,8 +213,8 @@
   {
    "path": "native/boot.js",
    "src": "files/native/boot.js",
-   "size": 119560,
-   "sha256": "ffd32a3852c8fc0047b87e6e678cd86d0c070a162c9ff9849982bfbc5a7b6136"
+   "size": 131615,
+   "sha256": "94ea4fd6bec90e7cc9c89a5a06df41572a4aa49b09831892e388995d0d9ce491"
   },
   {
    "path": "native/dscheck.js",
@@ -225,8 +225,8 @@
   {
    "path": "native/env.js",
    "src": "files/native/env.js",
-   "size": 149729,
-   "sha256": "7d68b95e9ff50f8446465a79ae6eebd299db39d0c1743e388cbaed5481cdd94d"
+   "size": 150171,
+   "sha256": "a64e732fd20e2d0496a14383f8f350027c9aa5b2881edf2ad102e0851df2bbc9"
   },
   {
    "path": "native/hud.js",
@@ -237,8 +237,8 @@
   {
    "path": "native/overrides.js",
    "src": "files/native/overrides.js",
-   "size": 22038,
-   "sha256": "a99ad35d922d5ff0fcd438f62f1493d4df1d2865ab7b77a3dc3131837ace9fdc"
+   "size": 22233,
+   "sha256": "095d0772229aad5f4453def9b291c628f42f4d3371e40009e1164cb4c876fc98"
   },
   {
    "path": "native/page.js",
@@ -303,14 +303,14 @@
   {
    "path": "native/glcache/mesa_shader_cache_sf/0320eceef27d1f76fde4460063968938c646644a02cd416b057f963d801017f3/NV12B/foz_cache.foz",
    "src": "files/native/glcache/mesa_shader_cache_sf/0320eceef27d1f76fde4460063968938c646644a02cd416b057f963d801017f3/NV12B/foz_cache.foz",
-   "size": 423197,
-   "sha256": "aec25cc22358950a042e29bca3846a17cafd6f92c90ae934e70d76b4ef9061d0"
+   "size": 448182,
+   "sha256": "bb27a1962900c81266a1019ba45720bc3949318e596134f4f73b9aed06969ae2"
   },
   {
    "path": "native/glcache/mesa_shader_cache_sf/0320eceef27d1f76fde4460063968938c646644a02cd416b057f963d801017f3/NV12B/foz_cache_idx.foz",
    "src": "files/native/glcache/mesa_shader_cache_sf/0320eceef27d1f76fde4460063968938c646644a02cd416b057f963d801017f3/NV12B/foz_cache_idx.foz",
-   "size": 8656,
-   "sha256": "fa2ed82967915070fab2888386fc1615e2050d2b4b79b8b2893a17de3b45230d"
+   "size": 9040,
+   "sha256": "640b6053d13e00412b724a68dff46e97b122c0554528e157c195552c93801d1a"
   }
  ]
 }

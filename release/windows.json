@@ -1,0 +1,375 @@
+{
+ "format": 1,
+ "game_version": "1.0.4-beta",
+ "port_version": "1.0.4-beta NX 2",
+ "port_release": 2,
+ "date": "2026-12-31",
+ "upstream": {
+  "version": "1.0.4-beta",
+  "url": "https://github.com/BranchUnknown/ki-ultimate/releases/download/v1.0.4-beta/KI.Ultimate.Setup.exe",
+  "size": 108775424,
+  "sha256": "205baaf60f1c432afe30161bbb36b6f6110ee094ca22f6daf74c69aec5d445f3"
+ },
+ "files": [
+  {
+   "path": "lib/arc-worker.js",
+   "size": 726,
+   "sha256": "ac20ef5edf773628baf97ae2bd7d7b9c20ffe8cd87a117b43006c2d5bdf868da"
+  },
+  {
+   "path": "lib/arcbuild.js",
+   "size": 1826,
+   "sha256": "7d426cc5d95c17a17701b9e49b8951c39a1d393935a9b8a5d4c8f85a1da643a4"
+  },
+  {
+   "path": "lib/arcpool.js",
+   "size": 2382,
+   "sha256": "e7112249fa0b1bd7874a5dd984e5cd34e32c9d0b5a9374a990e14e1351d17c81"
+  },
+  {
+   "path": "lib/build.js",
+   "size": 9493,
+   "sha256": "475089fbec8587c2cf104ccd03ab4a21d91469bef9040862fe2aabc4f802dd0a"
+  },
+  {
+   "path": "lib/icon.js",
+   "size": 968,
+   "sha256": "6143ba57d83e92720f454963ef15ea791e09e28f493d588a2dbc68ccdd76a5c0"
+  },
+  {
+   "path": "lib/nro.js",
+   "size": 1591,
+   "sha256": "d82226fee5db02f18a23276d2ab7d36492df361bb9123f01aa70c70c0a4e028e"
+  },
+  {
+   "path": "lib/nxpack.mjs",
+   "size": 11755,
+   "sha256": "1c3cde7d401f06046dbda63659a2883e74ce69d032f7044d8c4bb6a54b3e6be5"
+  },
+  {
+   "path": "lib/pak.js",
+   "size": 4193,
+   "sha256": "6249febf31229a898f1691960ed9f58197ace567b9fe841633ccaddc615348a0"
+  },
+  {
+   "path": "lib/sky.js",
+   "size": 3796,
+   "sha256": "3852ef0fe77c89cb13b0bf3cda67e6be59742cf5199c5a30600529f1b176ca06"
+  },
+  {
+   "path": "lib/wasi.js",
+   "size": 11851,
+   "sha256": "11d58ed6b05052016b9bd43554cfd415b7fef39361e066502e317aed0d3ffcd2"
+  },
+  {
+   "path": "lib/zip.js",
+   "size": 6484,
+   "sha256": "93f92e8950f1ec6a63179cbd1708a7703c435ae5f72fcfa7fa97afa44f699126"
+  },
+  {
+   "path": "release/NOTICES.txt",
+   "size": 2291,
+   "sha256": "269d137c76e4334997a6573914b38dbe1b808eb7ee7df3a0246490124c6d0ca9"
+  },
+  {
+   "path": "release/arc.h",
+   "size": 11326,
+   "sha256": "849c62534438519d7bc03c2ded1a620af42e1f3c9db0d1905ae6195a4cf5cb1b"
+  },
+  {
+   "path": "release/arcgen.js",
+   "size": 13807,
+   "sha256": "108e12d81a86616d1a42e2b63ee0ecc922cd1f0af91bd35c8d82ca2ae981e400"
+  },
+  {
+   "path": "release/arcmod.js",
+   "size": 6239,
+   "sha256": "a7182fc3006239b348473af8f817d5666f555ff66c41af588effc7c6dda5db32"
+  },
+  {
+   "path": "release/ki-port.nro",
+   "size": 26535368,
+   "sha256": "2c37182303220548e1c0817c73e76ca149e3f336c66e6a38dc0f1fa451c32bd0"
+  },
+  {
+   "path": "release/llvm.wasm",
+   "size": 71896713,
+   "sha256": "32103f70699d75afc48e6859c628015c4af8ea4386078a0231bd2ad9a1d53802"
+  },
+  {
+   "path": "release/manifest.json",
+   "size": 10657,
+   "sha256": "2180d874358a7e92dc397a68d5b9a5d562930ef86999e309b09c91e0daea6919"
+  },
+  {
+   "path": "release/manifest.json.sig",
+   "size": 89,
+   "sha256": "f5f98e9b9b385c2fc334a1572e33dffddeb2dc78f283b445423155c742526c2f"
+  },
+  {
+   "path": "release/files/native/arc.js",
+   "size": 7504,
+   "sha256": "7303570bdeac6328733e902fd9371cfa70cff8758aee64215b7ff543085d6fe5"
+  },
+  {
+   "path": "release/files/native/arccheck.js",
+   "size": 3685,
+   "sha256": "16b4930d69b150a00924dd11d9fca16b8dde4127dbf0f9d70b32020534a300f4"
+  },
+  {
+   "path": "release/files/native/boot.js",
+   "size": 131615,
+   "sha256": "94ea4fd6bec90e7cc9c89a5a06df41572a4aa49b09831892e388995d0d9ce491"
+  },
+  {
+   "path": "release/files/native/dscheck.js",
+   "size": 2628,
+   "sha256": "adb65ab7c50e9e2f5ec2648cc2e30fca80961b7ddc9c3b26661bdac706442c8c"
+  },
+  {
+   "path": "release/files/native/env.js",
+   "size": 150171,
+   "sha256": "a64e732fd20e2d0496a14383f8f350027c9aa5b2881edf2ad102e0851df2bbc9"
+  },
+  {
+   "path": "release/files/native/font.ttf",
+   "size": 515228,
+   "sha256": "d29d1aaad5612dcca6ee92820b52c84e93511624e0500f3556ddc09e0b507225"
+  },
+  {
+   "path": "release/files/native/hud.js",
+   "size": 26384,
+   "sha256": "6d00dce4706062eff9888356c25f8186f9c32466449c81ce30d7c88f856249c6"
+  },
+  {
+   "path": "release/files/native/overrides.js",
+   "size": 22233,
+   "sha256": "095d0772229aad5f4453def9b291c628f42f4d3371e40009e1164cb4c876fc98"
+  },
+  {
+   "path": "release/files/native/page.js",
+   "size": 79754,
+   "sha256": "01c42af5458598d1e35eb18b3af4ba90c3fea78fb443cdd2ca91d4f7f5e60dd4"
+  },
+  {
+   "path": "release/files/native/paint.js",
+   "size": 65015,
+   "sha256": "c64e6b4e96fe8ea908c1b423f04630e9af1c602afa30fd243863c832a204d166"
+  },
+  {
+   "path": "release/files/native/shakegen.js",
+   "size": 1194,
+   "sha256": "206c1114b55be18fa3c0ecbf4490000b67d0296b84121ed885f8397e5204c353"
+  },
+  {
+   "path": "release/files/native/shakes.json",
+   "size": 2227,
+   "sha256": "4e0c8a37f5b49e77b72bc8488ba44864761c19209bdf93f70c7629bba5a60a03"
+  },
+  {
+   "path": "release/files/native/stagecheck.js",
+   "size": 3726,
+   "sha256": "2b2961e84911cf17cf5e7037d7229dfcfce3e6dda7b405c6fa456eab3f40dee9"
+  },
+  {
+   "path": "release/files/native/stages.js",
+   "size": 15769,
+   "sha256": "44f5a17ef9fc476919c7c91b75f17bf65ca94ed5819be8e28a737958b5f2ca6a"
+  },
+  {
+   "path": "release/files/native/symbols.ttf",
+   "size": 708920,
+   "sha256": "a4c5bc453ca281d90ea079e596da7ae0dfeb5777497c29ec254e76d97ff6f890"
+  },
+  {
+   "path": "release/files/native/touch.js",
+   "size": 12943,
+   "sha256": "3dd0dfddbe5a6fa8bc9401d02cf181a6c82a77443e59bb6d5caebd2b76282e7a"
+  },
+  {
+   "path": "release/files/native/update.js",
+   "size": 16656,
+   "sha256": "933fab0965280e01f58c20974994c356e8c154902a49c4e3f9990bb33c0592dc"
+  },
+  {
+   "path": "release/files/native/webgl.js",
+   "size": 58041,
+   "sha256": "0f2d336d744d73dd936073e8880f27c0c1147ca077c5b874b6b33fbcb056207e"
+  },
+  {
+   "path": "release/files/native/art/metal.json",
+   "size": 1997,
+   "sha256": "3a4f90b318c35c3df40d34f11b8902040d3e60ded06a03706fdaa3fa3ac65e67"
+  },
+  {
+   "path": "release/files/native/art/meter_dark.png",
+   "size": 809,
+   "sha256": "03cb2140389f1eff2b0f6013e58f6065894053e1c3d30cf87c2128118b19d932"
+  },
+  {
+   "path": "release/files/native/art/meter_flash.png",
+   "size": 6397,
+   "sha256": "5bafb56f927060ee28748d461342da85a2fbf622992048a92343191898031677"
+  },
+  {
+   "path": "release/files/native/art/meter_gold.png",
+   "size": 6238,
+   "sha256": "6d29a508da24619a9c5c74b59db53a82090da6d97c0a5e2675c28ffb23957a26"
+  },
+  {
+   "path": "release/files/native/art/meter_red.png",
+   "size": 6628,
+   "sha256": "2fe903653aaab8f2a1071db4a810923905bc41efdcd1c960ba7763aaac1de195"
+  },
+  {
+   "path": "release/files/native/art/title.json",
+   "size": 124,
+   "sha256": "d6f944f6d91c31eb71d8a85c46294b365449646716250a753d6b4144f70a2b6c"
+  },
+  {
+   "path": "release/files/native/art/metal/awesome_0.png",
+   "size": 68107,
+   "sha256": "7a1b390722d344002ee90e0e2a2f7436bcdb5ba729e73ad34fccef1f82d3be4b"
+  },
+  {
+   "path": "release/files/native/art/metal/banner-DRAW_0.png",
+   "size": 10379,
+   "sha256": "c9d6216c6dbb42f1ecc5d7b5ae9dc60d12dc716e64579463c48b014b7156ff33"
+  },
+  {
+   "path": "release/files/native/art/metal/banner-PLAYER-1-WINS_0.png",
+   "size": 20322,
+   "sha256": "588a3f14c747729a2997a6154dccfabfc0faed7a1bc62e213cf4d65761b51387"
+  },
+  {
+   "path": "release/files/native/art/metal/banner-PLAYER-2-WINS_0.png",
+   "size": 21326,
+   "sha256": "80b35fb5a1abfedce3671fa9a80d7b30d67d9b56c51d51c813aab75f82fa97d7"
+  },
+  {
+   "path": "release/files/native/art/metal/ko_0.png",
+   "size": 33325,
+   "sha256": "066b3e0103638fdb28695a4f7eeff2d40971619db1330f3502f662e4b0534ba6"
+  },
+  {
+   "path": "release/files/native/art/metal/ready_0.png",
+   "size": 11420,
+   "sha256": "21dbf44a9776955af2888479059b4b0d6ec9a48c4e30ddc4debac031b94a7616"
+  },
+  {
+   "path": "release/files/native/art/metal/ready_1.png",
+   "size": 4838,
+   "sha256": "0bc5ea4aa0a4e0c03815dd2ca2e0d32629228acbbf926f4fdd097e1c01b8935b"
+  },
+  {
+   "path": "release/files/native/art/metal/ready_2.png",
+   "size": 9138,
+   "sha256": "6f005fa3dfe98f4f4747865a70e5426a7d0eeedf9f855ee9d7a8eb761d0e3224"
+  },
+  {
+   "path": "release/files/native/art/metal/ready_3.png",
+   "size": 6996,
+   "sha256": "c546769a5307f18e6d75f77f0203c74cce1ec56d2d152969521b22d2da086acf"
+  },
+  {
+   "path": "release/files/native/art/metal/ready_4.png",
+   "size": 10448,
+   "sha256": "e0a853f850f5bfa9f033b96063fa765eec2605a29a13fed1051c621158736542"
+  },
+  {
+   "path": "release/files/native/art/metal/supreme_0.png",
+   "size": 59881,
+   "sha256": "be9d6b44bca6d0b9e13fb60fb2b494a512ffa414762c40c428d408d2bee0930f"
+  },
+  {
+   "path": "release/files/native/art/metal/ultimate_0.png",
+   "size": 434113,
+   "sha256": "2e97ffbb11978fc0dc52cb7feb48fe9bb089b39ed22c7dbcdacf7fb6a24cbac7"
+  },
+  {
+   "path": "release/files/native/art/title/black.png",
+   "size": 75183,
+   "sha256": "1e802aaf90bf13dd77a8cdac4304dc18b74ff5e34e4658481220550682738ada"
+  },
+  {
+   "path": "release/files/native/art/title/chrome.png",
+   "size": 153722,
+   "sha256": "5a2160727d080b4011bdeeb2b577da3c57a1bb4dca3542d8a7d2b90c1b65b3a0"
+  },
+  {
+   "path": "release/files/native/art/title/letter0.png",
+   "size": 10705,
+   "sha256": "00baf7337f54a2116c03dbeb5cd0bf32b7a30d7d5a4be8a3bc66d92e8b4129c7"
+  },
+  {
+   "path": "release/files/native/art/title/letter1.png",
+   "size": 5924,
+   "sha256": "d40921063e1003d294e55dbebebd28b68b8398de7f3fd162e4f8ae1b50f34e04"
+  },
+  {
+   "path": "release/files/native/art/title/letter2.png",
+   "size": 6558,
+   "sha256": "628aa97224e90333699bc9835c255ac91c76429d1d49f4e7cc9bf74a3bb34615"
+  },
+  {
+   "path": "release/files/native/art/title/letter3.png",
+   "size": 7140,
+   "sha256": "31d85249383873796263a16c6d6f22d8be1834607361d8dea0d19a1c54634817"
+  },
+  {
+   "path": "release/files/native/art/title/letter4.png",
+   "size": 13050,
+   "sha256": "feb6bf625a56244750c7d823cd423205c37cdaacf5b4734b89bf6d7faf2d0eb0"
+  },
+  {
+   "path": "release/files/native/art/title/letter5.png",
+   "size": 11234,
+   "sha256": "c2d372b1b88cc1cad3ea5c0a050a6925f6213757fb1a21884f188aee3b9ee782"
+  },
+  {
+   "path": "release/files/native/art/title/letter6.png",
+   "size": 6558,
+   "sha256": "628aa97224e90333699bc9835c255ac91c76429d1d49f4e7cc9bf74a3bb34615"
+  },
+  {
+   "path": "release/files/native/art/title/letter7.png",
+   "size": 7716,
+   "sha256": "18657f1f5f85ac86466d54672a673bf042dceab2e0bdb325fdcb45a1bac58dbd"
+  },
+  {
+   "path": "release/files/native/art/title/metal.png",
+   "size": 143914,
+   "sha256": "03f2451aef86161ec2b224239e10f3c9487200482b5cd17e21a4bd8c737c12cb"
+  },
+  {
+   "path": "release/files/native/art/title/word.png",
+   "size": 111232,
+   "sha256": "7c349002a88b8a10cd71fb63f58e87465d56d7a4a66c849ad08b304a8ef3da2f"
+  },
+  {
+   "path": "release/files/native/glcache/mesa_shader_cache_sf/0320eceef27d1f76fde4460063968938c646644a02cd416b057f963d801017f3/NV12B/foz_cache.foz",
+   "size": 448182,
+   "sha256": "bb27a1962900c81266a1019ba45720bc3949318e596134f4f73b9aed06969ae2"
+  },
+  {
+   "path": "release/files/native/glcache/mesa_shader_cache_sf/0320eceef27d1f76fde4460063968938c646644a02cd416b057f963d801017f3/NV12B/foz_cache_idx.foz",
+   "size": 9040,
+   "sha256": "640b6053d13e00412b724a68dff46e97b122c0554528e157c195552c93801d1a"
+  },
+  {
+   "path": "release/licenses/CLANG-LICENSE.txt",
+   "size": 15140,
+   "sha256": "ebcd9bbf783a73d05c53ba4d586b8d5813dcdf3bbec50265860ccc885e606f47"
+  },
+  {
+   "path": "release/licenses/LLD-LICENSE.txt",
+   "size": 15138,
+   "sha256": "f7891568956e34643eb6a0db1462db30820d40d7266e2a78063f2fe233ece5a0"
+  },
+  {
+   "path": "release/licenses/LLVM-LICENSE.txt",
+   "size": 15141,
+   "sha256": "8d85c1057d742e597985c7d4e6320b015a9139385cff4cbae06ffc0ebe89afee"
+  }
+ ]
+}
